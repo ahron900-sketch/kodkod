@@ -1,19 +1,19 @@
 {
  "items": [
   {
+   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Seeking Refuge on Resolution Island",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -46,14 +46,6 @@
   },
   {
    "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Maritime trade stagnates amid geopolitical uncertainty",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -439,8 +431,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +523,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-11-29 18:13:06",
+ "finished_utc": "2026-11-30 00:21:11",
  "summary": {
-  "text_rejected_no_verified_rewrite": 15,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
