@@ -1,23 +1,7 @@
 {
  "items": [
   {
-   "title": "Hubble Studies Galaxy Similar to Milky Way",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "APOD: 2026 November 27 – The Moon Watchers",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Shivelyuch Socked In",
+   "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,7 +17,27 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -62,6 +66,10 @@
   },
   {
    "title": "איך מתכוננים למתקפת סייבר - מהנייד שלכם ועד למחשב הסודי? | פודקאסט צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "חצה רמזורים אדומים, נסע נגד התנועה ונתפס",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -97,15 +105,23 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "פתח באש לעבר בני משפחתו ונעצר",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס חילופי מנכ\"ל 22.11.2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "כשילדים נהנים מהמשחק - הם גם לומדים ומתפתחים",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"דור השבעה באוקטובר הוא הדור של החלוצים בישראל\" | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"השעה המורכבת בה אנו מצויים מחייבת אותנו\" | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"לא הולכים עם ראש בקיר\" | הוועדה המסדרת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -134,18 +150,6 @@
   },
   {
    "title": "“הכלכלה הישראלית לא תוכל לממן את צרכי הביטחון” | ועדת הכספים הזמנית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "⁨ ⁨ “להשמיע את קולה של דינה ושל נשים רבות אחרות שנפגעו” | יום המאבק הבינלאומי למניעת אלימות נגד נשים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "\"הכל פייק. בסוף תהיה ממשלת אחדות וכל החוקים האלו ילכו\"|הוועדה המיוחדת לדיון בהצעת חוק היועמ\"ש לממשלה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "סערה בוועדה המיוחדת לביטול חוק השידורים: יו\"ר הוועדה ח\"כ בן ארי הוציאה מהאולם את שר התקשורת ח\"כ קרעי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -412,6 +416,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -503,9 +508,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-11-30 22:05:28",
+ "finished_utc": "2026-12-01 10:56:51",
  "summary": {
-  "text_rejected_no_verified_rewrite": 10,
+  "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
