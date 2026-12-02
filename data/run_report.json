@@ -1,7 +1,35 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+   "title": "Shades of Autumn and Winter in Japan",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water cris",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -17,31 +45,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -113,6 +117,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "מהומה בוועדה לשוויון חברתי-כלכלי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"דור השבעה באוקטובר הוא הדור של החלוצים בישראל\" | נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -146,10 +154,6 @@
   },
   {
    "title": "“עד היום דיברתי על אחריות של אחרים, מהיום האחריות מוטלת גם עליי” | נאומי בכורה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "“הכלכלה הישראלית לא תוכל לממן את צרכי הביטחון” | ועדת הכספים הזמנית",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -337,6 +341,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ד\"ר שפיר בוטנר, הפראמדיק הראשי במד\"א מלמד איך אוכלים סופגניה בצורה בטוחה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "מתנדבי נוער מד\"א דיאנה בוניאק ודולב כהן שהצילו את חייו של נהג ההסעות משחזרים את האירוע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -373,10 +381,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "חודש האזרח הוותיק - בגיל 75: הזאולוג ד\"ר חיים סיון תושב זיקים החליט להתנדב במד\"א ונרשם לקורס חובשים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -406,6 +410,7 @@
   }
  ],
  "ai_errors": [
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -508,9 +513,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-01 10:56:51",
+ "finished_utc": "2026-12-02 08:33:07",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 12,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
