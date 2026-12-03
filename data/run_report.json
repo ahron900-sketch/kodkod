@@ -1,11 +1,55 @@
 {
  "items": [
   {
-   "title": "Shades of Autumn and Winter in Japan",
+   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Approach Above Africa",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -21,10 +65,6 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -37,16 +77,16 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Access is key to ending AIDS, UN warns, in call to action",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "שב\"חים מאחורי דופן כפולה ברכב מסחרי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "צה\"ל של כולנו | מוקירים את משרתי הקבע - בימים ההם בזמן הזה | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "להיות שם | צה״ל",
@@ -69,7 +109,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "איך מתכוננים למתקפת סייבר - מהנייד שלכם ועד למחשב הסודי? | פודקאסט צה״ל",
+   "title": "רחפן משטרתי מאתר עבירות ממעוף הציפור",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -93,10 +133,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "שב\"חים מאחורי דופן כפולה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "גנב טרקטורון מחצר בית פרטי בנתיבות ונתפס",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -105,15 +141,35 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "רחפני המשטרה נגד פורעי החוק בכבישים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס חילופי מנכ\"ל 22.11.2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "כשילדים נהנים מהמשחק - הם גם לומדים ומתפתחים",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "‘שכחנו כמה יפה המגוון והשוני וכמה מרתקים ההבדלים בינינו’ | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "‘אני שייך לדור של ישראלים שמבינים שאין להם ארץ אחרת’ | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"עבודת המבקר היא כלי מרכזי בידי הכנסת במילוי תפקידה בפיקוח על הרשות המבצעת\" | בחירת השופט יוסף אלרון",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "⁨ ⁨ שיא הנאום הארוך ביותר במליאה נשבר! | השר קרעי נאם במשך יותר מ-12 שעות",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "יו\"ר הכנסת מתן כהנא: \"חובתנו בבית הזה היא לדאוג לכך שכל הפצועים בגוף ובנפש יטופלו כראוי\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "“יש עוד כלים חוץ מרוגלות שהממשלה לא השתמשה בהם במשך 4 שנים”|הוועדה למיגור הפשיעה והאלימות במגזר ערבי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -133,27 +189,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "׳הזדמנות היסטורית לאחדות׳ | הוועדה המיוחדת לדיון בהצעת חוק היועמ״ש לממשלה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דיון סוער עם פתיחת ישיבתה הראשונה של הוועדה המיוחדת למיגור הפשיעה והאלימות בחברה הערבית.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "השר גדעון סער מזהיר בוועדה המיוחדת: \"הרוב בבית הזה תמיד זמני, טיבו להשתנות\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "חברי הוועדה קמו לשירת התקווה לבקשתה של שלומית קלמנזון, אלמנתו של אלחנן, שנפל בבארי ב-7.10",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "“התפקיד שלי הוא לא לייצג מחנה אלא לבנות קשרים” | נאומי בכורה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "“עד היום דיברתי על אחריות של אחרים, מהיום האחריות מוטלת גם עליי” | נאומי בכורה במליאת הכנסת",
+   "title": "Rain in Gaza: The Whistle Hamas Was Waiting For.",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -178,10 +214,6 @@
   },
   {
    "title": "They almost didn’t make it home alive.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה נתניהו בחברון",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -213,19 +245,19 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "על הבנקים והפיקוח - מהי הוגנות עבור הלקוח",
+   "title": "על הבנקים והפיקוח (חלק 2) - מהי הוגנות עבור הלקוח",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "בנקים וטובת הציבור - עם המפקח על הבנקים",
+   "title": "על הבנקים והפיקוח (חלק 1) - בנקים וטובת הציבור (עם המפקח על הבנקים)",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "סדרת האינפלציה פרק 4 - הגביע הקדוש של הבנקים המרכזיים",
+   "title": "האינפלציה והבנק המרכזי (חלק 4) - הגביע הקדוש של הבנקים המרכזיים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "סדרת האינפלציה חלק 3: למה דווקא 2%?",
+   "title": "האינפלציה והבנק המרכזי (חלק 3): למה דווקא 2%?",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -422,6 +454,14 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -513,9 +553,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-02 08:33:07",
+ "finished_utc": "2026-12-03 10:42:43",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
+  "text_rejected_no_verified_rewrite": 20,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
