@@ -1,11 +1,15 @@
 {
  "items": [
   {
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "title": "Artemis III Crew Inspects Orion",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "I Am Artemis: Patricia Ortiz",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Gaza: Suspected meningitis cases quadruple",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -38,10 +42,6 @@
   },
   {
    "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "New plan centres persons with disabilities at heart of aid response",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -513,7 +513,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-04 16:05:15",
+ "finished_utc": "2026-12-04 23:17:47",
  "summary": {
   "text_rejected_no_verified_rewrite": 12,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
