@@ -1,15 +1,7 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Major Storm Soaks Southern California",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -17,7 +9,15 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Astronaut Installs IROSA",
+   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -45,28 +45,8 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "\"עבודת המבקר היא כלי מרכזי בידי הכנסת במילוי תפקידה בפיקוח על הרשות המבצעת\" | בחירת השופט יוסף אלרון",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הסודות מאחורי הכשרת הדור הבא של הלוחמים | פודקאסט צה״ל",
@@ -90,6 +70,10 @@
   },
   {
    "title": "ת\"שמעו איך הן נותנות את הלב - איך זה להיות מש\"קית ת\"ש? | פודקאסט צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "אוטובוס עם ליקויים ורכב שמזגזג בין רכבים נעצרו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -125,10 +109,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "נהגת נתפסה מתפללת וקוראת מהסידור בנהיגה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס חילופי מנכ\"ל 22.11.2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -142,6 +122,10 @@
   },
   {
    "title": "‘אני שייך לדור של ישראלים שמבינים שאין להם ארץ אחרת’ | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"עבודת המבקר היא כלי מרכזי בידי הכנסת במילוי תפקידה בפיקוח על הרשות המבצעת\" | בחירת השופט יוסף אלרון",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -438,10 +422,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +513,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-04 07:16:46",
+ "finished_utc": "2026-12-04 16:05:15",
  "summary": {
-  "text_rejected_no_verified_rewrite": 16,
+  "text_rejected_no_verified_rewrite": 12,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
