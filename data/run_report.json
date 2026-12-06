@@ -1,15 +1,15 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Artemis III Crew Inspects Orion",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA, Italy to Provide Update on Moon Base Plans",
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘Paralysed’ Security Council stalls UN chief election",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -42,14 +42,6 @@
   },
   {
    "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -161,6 +153,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "Real rain. Staged floods. Real suffering.",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "Rain in Gaza: The Whistle Hamas Was Waiting For.",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -182,10 +178,6 @@
   },
   {
    "title": "ראש הממשלה נתניהו ורעייתו בקלפי בירושלים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "They almost didn’t make it home alive.",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -425,8 +417,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -518,9 +508,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-06 11:30:55",
+ "finished_utc": "2026-12-06 19:30:33",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
+  "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
