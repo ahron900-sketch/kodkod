@@ -1,11 +1,19 @@
 {
  "items": [
   {
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Artemis III Crew Inspects Orion",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "title": "Deadly fighting derails Ebola response in DR Congo",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -26,14 +34,6 @@
   },
   {
    "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -508,7 +508,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-06 19:30:33",
+ "finished_utc": "2026-12-07 01:28:28",
  "summary": {
   "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
