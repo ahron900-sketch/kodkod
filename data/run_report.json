@@ -1,23 +1,67 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 7 – Deep Andromeda",
+   "title": "NASA’s Roman Space Telescope First Images Revealed",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "A Greener Anatahan",
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Artemis III Crew Inspects Orion",
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Major Storm Soaks Southern California",
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Satellites in the Thermosphere",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Live: Myanmar crisis in the spotlight",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Guterres: International humanitarian law under serious attack worldwide",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Humanitarians seek $37 billion for aid operations in 2027",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -25,43 +69,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "When harmony crosses borders",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Deadly fighting derails Ebola response in DR Congo",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘Paralysed’ Security Council stalls UN chief election",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Gaza: Suspected meningitis cases quadruple",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -86,6 +94,10 @@
   },
   {
    "title": "לפני שנה וחצי הוא הציל את חייו בשדה הקרב. ועכשיו הם נפגשים לראשונה מאז ❤️ | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ניסה להסתתר משוטרים ונתפס בסיוע רחפן",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -118,10 +130,6 @@
   },
   {
    "title": "שב\"חים מאחורי דופן כפולה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "גנב טרקטורון מחצר בית פרטי בנתיבות ונתפס",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -173,6 +181,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה בנימין נתניהו בהדלקת נר רביעי של חנוכה עם עובדי המל״ל במשרד רה\"מ",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "Real rain. Staged floods. Real suffering.",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -194,10 +206,6 @@
   },
   {
    "title": "PMO Spokesman Spielman: \"US military aid to Israel has always been a cross-the-aisle agreement\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה נתניהו ורעייתו בקלפי בירושלים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -281,6 +289,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"למה דווקא אני לבקנית?״",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -314,10 +326,6 @@
   },
   {
    "title": "ואיך עבר עליכם השבוע הראשון ללימודים?",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "צפו עד הסוף: כשתלמידים מפתיעים את המורים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -442,6 +450,8 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-07 10:25:41",
+ "finished_utc": "2026-12-07 23:59:47",
  "summary": {
-  "text_rejected_no_verified_rewrite": 16,
+  "text_rejected_no_verified_rewrite": 18,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
