@@ -1,11 +1,11 @@
 {
  "items": [
   {
-   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "title": "APOD: 2026 December 7 – Deep Andromeda",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "title": "A Greener Anatahan",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -13,7 +13,27 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Major Storm Soaks Southern California",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Malawi: From surviving child marriage to running a business",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "When harmony crosses borders",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Deadly fighting derails Ebola response in DR Congo",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -45,6 +65,10 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "הסודות מאחורי הכשרת הדור הבא של הלוחמים | פודקאסט צה״ל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -62,10 +86,6 @@
   },
   {
    "title": "לפני שנה וחצי הוא הציל את חייו בשדה הקרב. ועכשיו הם נפגשים לראשונה מאז ❤️ | צה״ל",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ת\"שמעו איך הן נותנות את הלב - איך זה להיות מש\"קית ת\"ש? | פודקאסט צה״ל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -417,6 +437,11 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -508,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-07 01:28:28",
+ "finished_utc": "2026-12-07 10:25:41",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 16,
   "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
