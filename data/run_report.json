@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Perseverance Captures a Record-Breaking Drive",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terro",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -10,34 +66,6 @@
   },
   {
    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Live: Myanmar crisis in the spotlight",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Guterres: International humanitarian law under serious attack worldwide",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Humanitarians seek $37 billion for aid operations in 2027",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Malawi: From surviving child marriage to running a business",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Deadly fighting derails Ebola response in DR Congo",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -62,6 +90,10 @@
   },
   {
    "title": "לפני שנה וחצי הוא הציל את חייו בשדה הקרב. ועכשיו הם נפגשים לראשונה מאז ❤️ | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -97,15 +129,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "שב\"חים מאחורי דופן כפולה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס חילופי מנכ\"ל 22.11.2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "כשילדים נהנים מהמשחק - הם גם לומדים ומתפתחים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -197,6 +221,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "חינוך פיננסי לילדים (וגם לגדולים)",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "על הבנקים והפיקוח (חלק 4) - סיכונים מול יציבות",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -226,10 +254,6 @@
   },
   {
    "title": "\"שאני אופיע על שטר? מה פתאום!\" - סיפורי השטרות והנשים שמופיעות על-פניהם",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "כך נקבעים השערים היציגים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -412,7 +436,13 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -503,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-08 10:46:38",
+ "finished_utc": "2026-12-08 22:08:09",
  "summary": {
-  "text_rejected_no_verified_rewrite": 10,
-  "video_rejected_enrich_failed_or_not_newsworthy": 90
+  "text_rejected_no_verified_rewrite": 17,
+  "video_rejected_enrich_failed_or_not_newsworthy": 89
  }
 }
