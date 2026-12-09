@@ -1,31 +1,27 @@
 {
  "items": [
   {
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+   "title": "Hunting for Hidden Fires in the Amazon",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Perseverance Captures a Record-Breaking Drive",
+   "title": "December 2026 Satellite Puzzler",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -54,14 +50,6 @@
   },
   {
    "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -357,6 +345,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "\"הגיבורים\" - ארבעה מתנדבי מד\"א חוזרים לרגעי ההצלה שלא שכחו",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הגיבורים של מד\"א - נלחמים על החיים",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ד\"ר שפיר בוטנר, הפראמדיק הראשי במד\"א מלמד איך אוכלים סופגניה בצורה בטוחה",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -389,14 +385,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "חובש במוקד 101 של מד\"א יאיר וינמן הציל חיים דרך הטיקטוק",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דקות מאסון: חובש מד\"א יוסי קסוטו הציל את חייו של תינוק שנחנק ממחק",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -426,9 +414,6 @@
   }
  ],
  "ai_errors": [
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +518,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-08 22:08:09",
+ "finished_utc": "2026-12-09 06:47:21",
  "summary": {
-  "text_rejected_no_verified_rewrite": 17,
+  "text_rejected_no_verified_rewrite": 14,
   "video_rejected_enrich_failed_or_not_newsworthy": 89
  }
 }
