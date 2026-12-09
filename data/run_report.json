@@ -1,23 +1,51 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Hunting for Hidden Fires in the Amazon",
+   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "December 2026 Satellite Puzzler",
+   "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "A Colorful View from the International Space Station",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -49,11 +77,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Aiming Higher initiative increases education opportunities for young refugees",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -117,10 +141,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "טקס חילופי מנכ\"ל 22.11.2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "״לא משנה מי הכניס אתכם לכנסת, אלא בשביל מה נכנסתם״ | הוועדה המיוחדת לדיון בהצעת חוק יסוד: השפיטה",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -161,6 +181,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה בנימין נתניהו בטקס מצטייני המוסד לשנת 2026 בבית הנשיא",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה בנימין נתניהו בהדלקת נר רביעי של חנוכה עם עובדי המל״ל במשרד רה\"מ",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -182,10 +206,6 @@
   },
   {
    "title": "ברכת ראש הממשלה בנימין נתניהו לרגל חג הסיגד",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "PMO Spokesman Spielman: \"US military aid to Israel has always been a cross-the-aisle agreement\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -245,6 +265,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "מעסיקים, העובדים שלכם תרמו השנה? אתם יכולים לעזור להם לקבל יותר נטו בתלוש!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -262,10 +290,6 @@
   },
   {
    "title": "لا تضغطوا قبل أن تتحققوا! 📱⚠️",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס – פרק 49: אירוע חסר תקדים – מס חברות גלובלי מינימלי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -345,6 +369,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "להציל חיים ולתת תקווה מהמוקד - רינת בן דוד ממד\"א על השיחה המצמררת מהנובה ב-7.10",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מסורת של אור: חנוכייה על אמבולנס-החובש ומנהל בית חב\"ד מד\"א יונתן שפיצר עובר בתחנות להדלקת נרות מרגשת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"הגיבורים\" - ארבעה מתנדבי מד\"א חוזרים לרגעי ההצלה שלא שכחו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -377,14 +409,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "פסטיבל מספרי סיפורים עם יוסי אלפי - מגן דוד אדום סיפורים מצילי חיים - חלק א'",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "חווה התקף בשידור חי בטיקטוק-בזכות הטיפול של חובש מד\"א במהלך השידור החי השתפר מצב המטופל והוא התאושש",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -414,6 +438,12 @@
   }
  ],
  "ai_errors": [
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -518,9 +548,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-09 06:47:21",
+ "finished_utc": "2026-12-09 22:10:29",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
+  "text_rejected_no_verified_rewrite": 20,
   "video_rejected_enrich_failed_or_not_newsworthy": 89
  }
 }
