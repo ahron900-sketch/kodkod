@@ -1,23 +1,43 @@
 {
  "items": [
   {
-   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "title": "Historical Wind Tunnel Gallery",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Replica Spacesuit at Embassy of Italy",
+   "title": "Basic Object Motion",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "title": "Motion of Free Falling Object",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "title": "Free Fall without Air Resistance",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "title": "Falling Object with Air Resistance",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Aircraft Motion – Newton’s first law",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Aircraft Translations",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Airplane Parts and Function",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Winglets",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -29,7 +49,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -63,6 +83,10 @@
   {
    "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
    "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -162,6 +186,14 @@
   },
   {
    "title": "\"דור השבעה באוקטובר הוא הדור של החלוצים בישראל\" | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט באזכרה במלאות 3 שנים לנפילת בנו גל ז\"ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט ביקר בכותל, לציון השבעת הממשלה ה-38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -278,10 +310,6 @@
   },
   {
    "title": "لا تضغطوا قبل أن تتحققوا! 📱⚠️",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -442,6 +470,13 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +568,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-11 03:45:52",
+ "finished_utc": "2026-12-11 20:12:35",
  "summary": {
-  "text_rejected_no_verified_rewrite": 16,
-  "video_rejected_enrich_failed_or_not_newsworthy": 90
+  "text_rejected_no_verified_rewrite": 21,
+  "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
