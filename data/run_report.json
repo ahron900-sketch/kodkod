@@ -1,11 +1,19 @@
 {
  "items": [
   {
-   "title": "A Wet Turnaround for the Four Corners",
+   "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "title": "Replica Spacesuit at Embassy of Italy",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -13,15 +21,39 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "A Colorful View from the International Space Station",
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Y",
+   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Afghanistan in the spotlight",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -31,46 +63,6 @@
   {
    "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Nearly 4 million Syrians return home two years after political transition",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terro",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -94,6 +86,10 @@
   },
   {
    "title": "לפני שנה וחצי הוא הציל את חייו בשדה הקרב. ועכשיו הם נפגשים לראשונה מאז ❤️ | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "נהרסו תחנות דלק פיראטיות ברהט",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -129,7 +125,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ניסו להסתתר מהשוטרים - עד שהגיע הרחפן",
+   "title": "“שפל כזה לא ראינו” | הצעת החוק לביטול השינוי בהרכב הוועדה לבחירת שופטים במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -169,7 +165,11 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "\"השעה המורכבת בה אנו מצויים מחייבת אותנו\" | נאומי בכורה במליאת הכנסת",
+   "title": "ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה הראשונה של ממשלת ישראל ה-38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ממשלת ישראל ה-38 - הצילום הרשמי בבית הנשיא",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -194,10 +194,6 @@
   },
   {
    "title": "🔔 EUROPE, WAKE UP! 🔔",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ברכת ראש הממשלה בנימין נתניהו לרגל חג הסיגד",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -282,6 +278,10 @@
   },
   {
    "title": "لا تضغطوا قبل أن تتحققوا! 📱⚠️",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -442,7 +442,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -533,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-10 10:26:03",
+ "finished_utc": "2026-12-11 03:45:52",
  "summary": {
-  "text_rejected_no_verified_rewrite": 17,
-  "video_rejected_enrich_failed_or_not_newsworthy": 89
+  "text_rejected_no_verified_rewrite": 16,
+  "video_rejected_enrich_failed_or_not_newsworthy": 90
  }
 }
