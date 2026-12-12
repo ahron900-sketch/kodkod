@@ -1,39 +1,27 @@
 {
  "items": [
   {
-   "title": "Historical Wind Tunnel Gallery",
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Basic Object Motion",
+   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Motion of Free Falling Object",
+   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights expe",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Free Fall without Air Resistance",
+   "title": "Security Council LIVE: Syria’s fragile progress",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Falling Object with Air Resistance",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Aircraft Motion – Newton’s first law",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Aircraft Translations",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Airplane Parts and Function",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Winglets",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -53,40 +41,8 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: Afghanistan in the spotlight",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -313,6 +269,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "הסמכה, התנסות בשוק העבודה וניהול חיים עצמאי - זו \"מגמה לעתיד\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"למה דווקא אני לבקנית?״",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -465,16 +425,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -568,9 +518,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-11 20:12:35",
+ "finished_utc": "2026-12-12 10:33:35",
  "summary": {
-  "text_rejected_no_verified_rewrite": 21,
+  "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
