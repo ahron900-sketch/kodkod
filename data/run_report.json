@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -43,6 +43,10 @@
   {
    "title": "Security Council LIVE: Afghanistan in the spotlight",
    "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "14 ביולי 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -405,10 +409,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "14 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "4 ביוני 2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   }
@@ -518,7 +518,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-12 10:33:35",
+ "finished_utc": "2026-12-13 02:22:38",
  "summary": {
   "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
