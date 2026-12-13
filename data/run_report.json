@@ -1,6 +1,10 @@
 {
  "items": [
   {
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -43,10 +47,6 @@
   {
    "title": "Security Council LIVE: Afghanistan in the spotlight",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "14 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -105,7 +105,15 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "הבלשים עשו תרגיל לשודד הסדרתי",
+   "title": "רה\"מ הנכנס גדי איזנקוט והשרים תופסים את מקומם סביב שולחן הממשלה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -130,22 +138,6 @@
   },
   {
    "title": "⁨ ⁨ שיא הנאום הארוך ביותר במליאה נשבר! | השר קרעי נאם במשך יותר מ-12 שעות",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "יו\"ר הכנסת מתן כהנא: \"חובתנו בבית הזה היא לדאוג לכך שכל הפצועים בגוף ובנפש יטופלו כראוי\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "“יש עוד כלים חוץ מרוגלות שהממשלה לא השתמשה בהם במשך 4 שנים”|הוועדה למיגור הפשיעה והאלימות במגזר ערבי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "מהומה בוועדה לשוויון חברתי-כלכלי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "\"דור השבעה באוקטובר הוא הדור של החלוצים בישראל\" | נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -186,6 +178,10 @@
   },
   {
    "title": "🔔 EUROPE, WAKE UP! 🔔",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "טקס כניסה לשרת האוצר לירן אבישר בן-חורין",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -245,6 +241,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "שכירות ושכירים, תרמתם השנה? אולי מגיע לכם יותר נטו בתלוש💸",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -266,10 +270,6 @@
   },
   {
    "title": "הנצחת קרוב משפחה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "لا تضغطوا قبل أن تتحققوا! 📱⚠️",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -409,11 +409,16 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "14 ביולי 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "4 ביוני 2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   }
  ],
  "ai_errors": [
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -518,9 +523,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-13 02:22:38",
+ "finished_utc": "2026-12-13 16:29:55",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 12,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
