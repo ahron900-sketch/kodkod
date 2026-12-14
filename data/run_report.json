@@ -1,7 +1,19 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -30,14 +42,6 @@
   },
   {
    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -141,6 +145,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "PM Eisenkot Holds First Security Assessment",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה גדי איזנקוט באזכרה במלאות 3 שנים לנפילת בנו גל ז\"ל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -177,10 +185,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "🔔 EUROPE, WAKE UP! 🔔",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס כניסה לשרת האוצר לירן אבישר בן-חורין",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -198,10 +202,6 @@
   },
   {
    "title": "מההייטק למגזר הציבורי: המהלכים שרהב שלום רביבו מובילה בארץ ובעולם בסייבר ובפיננסים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "למה 77% ממשקי הבית בישראל לא יכולים לקנות דירה? | גלית בן נאים, סגנית בכירה לכלכלן הראשי במשרד האוצר",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -430,7 +430,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
-  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -523,9 +523,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-13 16:29:55",
+ "finished_utc": "2026-12-14 06:42:29",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
-  "video_rejected_enrich_failed_or_not_newsworthy": 92
+  "text_rejected_no_verified_rewrite": 13,
+  "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
