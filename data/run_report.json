@@ -1,11 +1,39 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "title": "Cyclones Spinning in Opposite Directions",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "title": "Basic Object Motion",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter h",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Ukraine under fire",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "El Niño threatens more than 2 million children in Burundi",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Serbia: UN official calls for investigation after deadly blast",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -25,31 +53,11 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights expe",
+   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts un",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "Security Council LIVE: Syria’s fragile progress",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Afghanistan in the spotlight",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -74,6 +82,10 @@
   },
   {
    "title": "לפני שנה וחצי הוא הציל את חייו בשדה הקרב. ועכשיו הם נפגשים לראשונה מאז ❤️ | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "איבד את רגליו והמשיך את המסע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -145,6 +157,18 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "רה\"מ איזנקוט נפגש עם משפחות שנפגעו בשבעה באוקטובר לאחר ההצבעה על ההחלטה להקמת ועדה חקירה ממלכתית",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "PM Eisenkot Holds First Security Assessment",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -170,18 +194,6 @@
   },
   {
    "title": "ראש הממשלה בנימין נתניהו בהדלקת נר רביעי של חנוכה עם עובדי המל״ל במשרד רה\"מ",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "Real rain. Staged floods. Real suffering.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "Rain in Gaza: The Whistle Hamas Was Waiting For.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "How Hamas stole the winter - the new strategy",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -389,6 +401,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "14 בדצמבר 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -431,6 +447,10 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
@@ -523,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"expired_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-14 06:42:29",
+ "finished_utc": "2026-12-15 02:49:23",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
-  "video_rejected_enrich_failed_or_not_newsworthy": 91
+  "text_rejected_no_verified_rewrite": 15,
+  "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
