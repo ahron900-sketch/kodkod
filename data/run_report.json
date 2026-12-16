@@ -1,7 +1,15 @@
 {
  "items": [
   {
-   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Aqua Satellite Eyes Punjab Fires",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -9,23 +17,11 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Many Shades of Lake Magadi",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "NASA Invites Media to Boeing’s Starliner Launch",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Cyclones Spinning in Opposite Directions",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "NASA Data to Discovery Challenge",
+   "title": "Cuba facing its ‘most difficult year’ in decades",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -57,16 +53,20 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Ukraine under fire",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Serbia: UN official calls for investigation after deadly blast",
    "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה בנימין נתניהו בטקס מצטייני המוסד לשנת 2026 בבית הנשיא",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -105,10 +105,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "ניסה להסתתר משוטרים ונתפס בסיוע רחפן",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -129,6 +125,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "״הזכות להיות חבר כנסת היא זכות גדולה״ | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "\"לא כולם יכולים לשרת בצה\"ל אבל כולם יכולים לשרת\" | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "“אפשר לחלוק ולהתווכח, בלי לשכוח שאנו אחים” | נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -141,10 +145,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -154,14 +154,6 @@
   },
   {
    "title": "״לא משנה מי הכניס אתכם לכנסת, אלא בשביל מה נכנסתם״ | הוועדה המיוחדת לדיון בהצעת חוק יסוד: השפיטה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "‘שכחנו כמה יפה המגוון והשוני וכמה מרתקים ההבדלים בינינו’ | נאומי בכורה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "‘אני שייך לדור של ישראלים שמבינים שאין להם ארץ אחרת’ | נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -198,10 +190,6 @@
   },
   {
    "title": "ממשלת ישראל ה-38 - הצילום הרשמי בבית הנשיא",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה בנימין נתניהו בטקס מצטייני המוסד לשנת 2026 בבית הנשיא",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -452,9 +440,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -548,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-15 22:46:09",
+ "finished_utc": "2026-12-16 10:00:22",
  "summary": {
-  "text_rejected_no_verified_rewrite": 17,
+  "text_rejected_no_verified_rewrite": 14,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
