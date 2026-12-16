@@ -1,19 +1,39 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Aqua Satellite Eyes Punjab Fires",
+   "title": "OSIRIS-APEX Sees Earth from a Distance",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s Hubble Catches an Exploding Star",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "Great Egret at NASA Kennedy",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: How do we make peace last?",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Ukraine: War and cold forced nearly 4 million to flee",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -37,36 +57,8 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Child homicide rates in Latin America and Caribbean triple global average",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter h",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Serbia: UN official calls for investigation after deadly blast",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה בנימין נתניהו בטקס מצטייני המוסד לשנת 2026 בבית הנשיא",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "הפיגוע סגר בפניה את דלת הקצונה - ואז היא פתחה אחת אחרת | צה״ל",
@@ -105,6 +97,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ניסה להסתתר משוטרים ונתפס בסיוע רחפן",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -122,6 +118,10 @@
   },
   {
    "title": "רחפן מתעד עבירות בכביש 31",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "“תפקידך בכוח - שבחורי הישיבות לא יקבלו כלום” | הוועדה הזמנית לענייני הכספים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -145,6 +145,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -153,7 +157,11 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "״לא משנה מי הכניס אתכם לכנסת, אלא בשביל מה נכנסתם״ | הוועדה המיוחדת לדיון בהצעת חוק יסוד: השפיטה",
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה איזנקוט נפגש עם שגריר איחוד האמירויות הערביות בישראל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -186,10 +194,6 @@
   },
   {
    "title": "ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה הראשונה של ממשלת ישראל ה-38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ממשלת ישראל ה-38 - הצילום הרשמי בבית הנשיא",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -440,6 +444,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -533,9 +538,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-16 10:00:22",
+ "finished_utc": "2026-12-16 19:53:53",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
+  "text_rejected_no_verified_rewrite": 15,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
