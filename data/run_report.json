@@ -1,27 +1,23 @@
 {
  "items": [
   {
-   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "OSIRIS-APEX Sees Earth from a Distance",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA’s Hubble Catches an Exploding Star",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Great Egret at NASA Kennedy",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -46,10 +42,6 @@
   },
   {
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -443,8 +435,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -538,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-16 19:53:53",
+ "finished_utc": "2026-12-17 01:20:07",
  "summary": {
-  "text_rejected_no_verified_rewrite": 15,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
