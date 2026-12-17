@@ -1,11 +1,19 @@
 {
  "items": [
   {
-   "title": "Northern Coalsack Nebula",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -42,10 +50,6 @@
   },
   {
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -149,6 +153,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -182,10 +190,6 @@
   },
   {
    "title": "ראש הממשלה גדי איזנקוט ביקר בכותל, לציון השבעת הממשלה ה-38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה הראשונה של ממשלת ישראל ה-38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -434,6 +438,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -528,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-17 19:23:30",
+ "finished_utc": "2026-12-17 22:59:47",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
