@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "title": "Northern Coalsack Nebula",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -25,28 +41,12 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Cuba facing its ‘most difficult year’ in decades",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "איך נולדת רפורמה שתשפיע על הכיס של כולנו? חובב אלסטר ממשרד האוצר חושף הצצה ראשונה למאחורי הקלעים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -194,6 +194,10 @@
   },
   {
    "title": "\"לא משנה מה תהיה הקונסטלציה הפוליטית, פיתוח התשתיות ממשיך\" | אושרת דוד דקר סגנית החשבת הכללית באוצר",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "איך נולדת רפורמה שתשפיע על הכיס של כולנו? חובב אלסטר ממשרד האוצר חושף הצצה ראשונה למאחורי הקלעים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -429,6 +433,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -523,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-17 14:40:06",
+ "finished_utc": "2026-12-17 19:23:30",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 12,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
