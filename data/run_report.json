@@ -1,39 +1,15 @@
 {
  "items": [
   {
-   "title": "NASA Takes Quantum Communications to Skies",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Space Station Festivities",
+   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "EIC: Earth Science Technology Office",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "LEAP: Legged Exploration Across the Plume",
+   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -62,10 +38,6 @@
   },
   {
    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -467,13 +439,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -568,9 +533,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-18 19:50:32",
+ "finished_utc": "2026-12-18 23:25:59",
  "summary": {
-  "text_rejected_no_verified_rewrite": 20,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
