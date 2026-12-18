@@ -1,7 +1,15 @@
 {
  "items": [
   {
-   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "A Gold View of the Blue Planet",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -51,10 +59,6 @@
   {
    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Live interview with Elon Musk - International Smart Mobility Summit 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -357,6 +361,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "Live interview with Elon Musk - International Smart Mobility Summit 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "הגיבורים של מד\"א - החיים שמעבר לקו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -426,6 +434,8 @@
   }
  ],
  "ai_errors": [
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -533,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-18 02:04:10",
+ "finished_utc": "2026-12-18 08:18:03",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
+  "text_rejected_no_verified_rewrite": 15,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
