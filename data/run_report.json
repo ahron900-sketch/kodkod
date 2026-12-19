@@ -5,6 +5,18 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -33,10 +45,6 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -45,12 +53,12 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Security Council LIVE: How do we make peace last?",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "Ukraine: War and cold forced nearly 4 million to flee",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -150,14 +158,6 @@
   },
   {
    "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -533,7 +533,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-19 14:31:55",
+ "finished_utc": "2026-12-19 18:45:56",
  "summary": {
   "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
