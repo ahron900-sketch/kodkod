@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -49,11 +57,23 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
+   "title": "רה\"מ הנכנס גדי איזנקוט והשרים תופסים את מקומם סביב שולחן הממשלה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
+   "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -145,15 +165,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "רה\"מ הנכנס גדי איזנקוט והשרים תופסים את מקומם סביב שולחן הממשלה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "רה”מ בנימין נתניהו: ״במקום להקים ממשלת אחים, הם מקימים ממשלת האחים המוסלמים״ | כינון הממשלה ה־38",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -162,14 +174,6 @@
   },
   {
    "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -182,6 +186,10 @@
   },
   {
    "title": "רה\"מ איזנקוט נפגש עם משפחות שנפגעו בשבעה באוקטובר לאחר ההצבעה על ההחלטה להקמת ועדה חקירה ממלכתית",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -434,6 +442,8 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -528,9 +538,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-19 02:30:38",
+ "finished_utc": "2026-12-19 08:29:10",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
+  "text_rejected_no_verified_rewrite": 14,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
