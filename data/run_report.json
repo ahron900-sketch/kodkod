@@ -53,11 +53,19 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
+   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
+   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "14 בדצמבר 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "14 ביולי 2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -161,6 +169,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -178,14 +194,6 @@
   },
   {
    "title": "רה\"מ איזנקוט נפגש עם משפחות שנפגעו בשבעה באוקטובר לאחר ההצבעה על ההחלטה להקמת ועדה חקירה ממלכתית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -397,10 +405,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "14 בדצמבר 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -418,10 +422,6 @@
   },
   {
    "title": "15 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "14 ביולי 2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   }
  ],
@@ -533,7 +533,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-19 18:45:56",
+ "finished_utc": "2026-12-19 21:46:25",
  "summary": {
   "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
