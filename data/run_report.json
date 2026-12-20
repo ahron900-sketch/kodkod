@@ -1,10 +1,6 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -85,6 +81,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "תיעוד - שוד חנות תכשיטים בבידיה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "עקפו על קו לבן ונתפסו על חם",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -114,10 +114,6 @@
   },
   {
    "title": "רחפן משטרתי מאתר עבירות ממעוף הציפור",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "חצה רמזורים אדומים, נסע נגד התנועה ונתפס",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -210,10 +206,6 @@
   },
   {
    "title": "מי לא מכיר את כרטיס \"פייטר\"? מאחורי הקלעים על הארנק שהשפיע על עשרות אלפי מילואימניקים | משרד האוצר",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "מההייטק למגזר הציבורי: המהלכים שרהב שלום רביבו מובילה בארץ ובעולם בסייבר ובפיננסים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -443,8 +435,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -538,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-20 10:52:30",
+ "finished_utc": "2026-12-20 15:59:31",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
-  "video_rejected_enrich_failed_or_not_newsworthy": 93
+  "text_rejected_no_verified_rewrite": 13,
+  "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
