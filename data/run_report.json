@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "The courage to speak out and defend human rights",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -25,14 +49,6 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -43,66 +59,6 @@
   {
    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "איבד את רגליו והמשיך את המסע",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "אוטובוס עם ליקויים ורכב שמזגזג בין רכבים נעצרו",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "במהלך הדיון פנו הלומי קרב לחברי הוועדה המסדרת נגד מינויה של ח\"כ גבי לסקי ליו\"ר ועדת העבודה והרווחה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "🎙️ מה מדינות העולם יודעות על הנכסים שלכם? פרק 50 בפודמס!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "המטרה: יותר תלמידים שמסיימים עם \"בגרות-טק\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "יש דברים שגם אוהד הפועל וגם אוהד בית\"ר מסכימים עליהם!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "מסורת של אור: חנוכייה על אמבולנס-החובש ומנהל בית חב\"ד מד\"א יונתן שפיצר עובר בתחנות להדלקת נרות מרגשת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פסטיבל מספרי סיפורים עם יוסי אלפי - מגן דוד אדום סיפורים מצילי חיים - חלק ב'",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -133,6 +89,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "פעילות סמויה בדרום ת\"א",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "תיעוד - שוד חנות תכשיטים בבידיה",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -145,7 +105,15 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "איבד את רגליו והמשיך את המסע",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "נהרסו תחנות דלק פיראטיות ברהט",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -153,7 +121,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "רחפן משטרתי מאתר עבירות ממעוף הציפור",
+   "title": "אוטובוס עם ליקויים ורכב שמזגזג בין רכבים נעצרו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -177,6 +145,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "במהלך הדיון פנו הלומי קרב לחברי הוועדה המסדרת נגד מינויה של ח\"כ גבי לסקי ליו\"ר ועדת העבודה והרווחה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "רה\"מ הנכנס גדי איזנקוט והשרים תופסים את מקומם סביב שולחן הממשלה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -186,6 +158,10 @@
   },
   {
    "title": "ראש הממשלה המיועד ח”כ גדי איזנקוט :‘אפעל לילות כימים כדי להיות ראוי לאמון שלכם’ |כינון הממשלה ה־38",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה איזנקוט קיבל אגרת אישית ומכתב ממלך מרוקו: \"למינויך לתפקיד יש משמעות מיוחדת עבור מרוקו\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -222,10 +198,6 @@
   },
   {
    "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -285,7 +257,27 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "מעסיקים, העובדים שלכם תרמו השנה? אתם יכולים לעזור להם לקבל יותר נטו בתלוש!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "🎙️ מה מדינות העולם יודעות על הנכסים שלכם? פרק 50 בפודמס!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -321,6 +313,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "המטרה: יותר תלמידים שמסיימים עם \"בגרות-טק\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "עצרת הנוער המרכזית לזכרו של יצחק רבין ז\"ל לשנת תשפ\"ז",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -342,6 +338,10 @@
   },
   {
    "title": "קו L3 - זה החיים!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "יש דברים שגם אוהד הפועל וגם אוהד בית\"ר מסכימים עליהם!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -369,6 +369,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "מסורת של אור: חנוכייה על אמבולנס-החובש ומנהל בית חב\"ד מד\"א יונתן שפיצר עובר בתחנות להדלקת נרות מרגשת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"הגיבורים\" - ארבעה מתנדבי מד\"א חוזרים לרגעי ההצלה שלא שכחו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -386,6 +390,10 @@
   },
   {
    "title": "השיעור הכי חשוב בתיכון: שישה תלמידים הצילו את נהג ההסעות. מתנדבי נוער מד\"א שביצעו את ההחייאה משחזרים",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פסטיבל מספרי סיפורים עם יוסי אלפי - מגן דוד אדום סיפורים מצילי חיים - חלק ב'",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -422,6 +430,8 @@
   }
  ],
  "ai_errors": [
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -528,9 +538,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-21 08:57:12",
+ "finished_utc": "2026-12-21 18:42:55",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
+  "text_rejected_no_verified_rewrite": 15,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
