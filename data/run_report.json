@@ -1,10 +1,6 @@
 {
  "items": [
   {
-   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "The courage to speak out and defend human rights",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -57,6 +53,58 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "איבד את רגליו והמשיך את המסע",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "אוטובוס עם ליקויים ורכב שמזגזג בין רכבים נעצרו",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "במהלך הדיון פנו הלומי קרב לחברי הוועדה המסדרת נגד מינויה של ח\"כ גבי לסקי ליו\"ר ועדת העבודה והרווחה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "🎙️ מה מדינות העולם יודעות על הנכסים שלכם? פרק 50 בפודמס!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "המטרה: יותר תלמידים שמסיימים עם \"בגרות-טק\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "יש דברים שגם אוהד הפועל וגם אוהד בית\"ר מסכימים עליהם!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מסורת של אור: חנוכייה על אמבולנס-החובש ומנהל בית חב\"ד מד\"א יונתן שפיצר עובר בתחנות להדלקת נרות מרגשת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פסטיבל מספרי סיפורים עם יוסי אלפי - מגן דוד אדום סיפורים מצילי חיים - חלק ב'",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -97,23 +145,11 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "איבד את רגליו והמשיך את המסע",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "נהרסו תחנות דלק פיראטיות ברהט",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "ניסה להסתתר משוטרים ונתפס בסיוע רחפן",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "אוטובוס עם ליקויים ורכב שמזגזג בין רכבים נעצרו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -138,10 +174,6 @@
   },
   {
    "title": "“אפשר לחלוק ולהתווכח, בלי לשכוח שאנו אחים” | נאומי בכורה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "במהלך הדיון פנו הלומי קרב לחברי הוועדה המסדרת נגד מינויה של ח\"כ גבי לסקי ליו\"ר ועדת העבודה והרווחה",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -253,27 +285,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "מעסיקים, העובדים שלכם תרמו השנה? אתם יכולים לעזור להם לקבל יותר נטו בתלוש!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "🎙️ מה מדינות העולם יודעות על הנכסים שלכם? פרק 50 בפודמס!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -309,10 +321,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "המטרה: יותר תלמידים שמסיימים עם \"בגרות-טק\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "עצרת הנוער המרכזית לזכרו של יצחק רבין ז\"ל לשנת תשפ\"ז",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -334,10 +342,6 @@
   },
   {
    "title": "קו L3 - זה החיים!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "יש דברים שגם אוהד הפועל וגם אוהד בית\"ר מסכימים עליהם!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -365,10 +369,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "מסורת של אור: חנוכייה על אמבולנס-החובש ומנהל בית חב\"ד מד\"א יונתן שפיצר עובר בתחנות להדלקת נרות מרגשת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "\"הגיבורים\" - ארבעה מתנדבי מד\"א חוזרים לרגעי ההצלה שלא שכחו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -386,10 +386,6 @@
   },
   {
    "title": "השיעור הכי חשוב בתיכון: שישה תלמידים הצילו את נהג ההסעות. מתנדבי נוער מד\"א שביצעו את ההחייאה משחזרים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פסטיבל מספרי סיפורים עם יוסי אלפי - מגן דוד אדום סיפורים מצילי חיים - חלק ב'",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -426,7 +422,6 @@
   }
  ],
  "ai_errors": [
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -533,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-21 02:07:43",
+ "finished_utc": "2026-12-21 08:57:12",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
