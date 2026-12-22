@@ -1,15 +1,43 @@
 {
  "items": [
   {
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Famine projected in three areas of South Sudan by March",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,31 +61,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -161,6 +165,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה גדי איזנקוט לפני המראתו לארה\"ב לפגישה עם נשיא ארה\"ב דונלד טראמפ",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "ראש הממשלה איזנקוט קיבל אגרת אישית ומכתב ממלך מרוקו: \"למינויך לתפקיד יש משמעות מיוחדת עבור מרוקו\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -194,10 +202,6 @@
   },
   {
    "title": "רה\"מ איזנקוט נפגש עם משפחות שנפגעו בשבעה באוקטובר לאחר ההצבעה על ההחלטה להקמת ועדה חקירה ממלכתית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 14/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -445,6 +449,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -538,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-21 18:42:55",
+ "finished_utc": "2026-12-22 01:03:24",
  "summary": {
-  "text_rejected_no_verified_rewrite": 15,
+  "text_rejected_no_verified_rewrite": 16,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
