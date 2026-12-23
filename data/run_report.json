@@ -1,11 +1,23 @@
 {
  "items": [
   {
-   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response d",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "Space Out in the Large Magellanic Cloud",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -18,6 +30,10 @@
   },
   {
    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response d",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -37,52 +53,12 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "Live interview with Elon Musk - International Smart Mobility Summit 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "14 בדצמבר 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "27 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "16 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "15 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "14 ביולי 2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -149,6 +125,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "סגן השר לביטחון פנים במענה לשאילתות הח”כים: “לשר יש אמון מלא במשטרה ישראל” | מליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "“חוק הגיוס הוא הזדמנות לריפוי” | נאומי בכורה במליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "\"אקדיש תשומת לב מיוחדת להשכלה הגבוהה ולחסמים העומדים בפני הסטודנטים הערבים\"|נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -181,10 +165,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "במהלך הדיון פנו הלומי קרב לחברי הוועדה המסדרת נגד מינויה של ח\"כ גבי לסקי ליו\"ר ועדת העבודה והרווחה",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "פגישת ראש הממשלה איזנקוט ונשיא ארה\"ב טראמפ",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -202,6 +182,10 @@
   },
   {
    "title": "ראש הממשלה איזנקוט קיבל אגרת אישית ומכתב ממלך מרוקו: \"למינויך לתפקיד יש משמעות מיוחדת עבור מרוקו\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -278,6 +262,10 @@
   },
   {
    "title": "מעסיקים, העובדים שלכם תרמו השנה? אל תפספסו את ההזדמנות לעזור להם לממש את הזיכוי במס בתלוש השכר.",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -373,6 +361,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "Live interview with Elon Musk - International Smart Mobility Summit 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "הגיבורים של מד\"א - החיים שמעבר לקו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -413,11 +405,31 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "14 בדצמבר 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "מצדיעים ללוחמים על ארבע",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "בלשי יחידת צור תפיסת מפוקח עבריין מין",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "27 ביולי 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "16 ביולי 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "15 ביולי 2026",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "14 ביולי 2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   }
  ],
@@ -435,6 +447,9 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -528,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-23 15:05:52",
+ "finished_utc": "2026-12-23 20:44:08",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
-  "video_rejected_enrich_failed_or_not_newsworthy": 92
+  "text_rejected_no_verified_rewrite": 15,
+  "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
