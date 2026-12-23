@@ -1,7 +1,11 @@
 {
  "items": [
   {
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -9,7 +13,15 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response d",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -51,26 +63,6 @@
   {
    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט נפגש עם שגריר איחוד האמירויות הערביות בישראל",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "איך מתפקדים כשחייו של חייל תלויים בך? | פודקאסט צה״ל",
@@ -193,11 +185,23 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה איזנקוט נפגש עם שגריר איחוד האמירויות הערביות בישראל",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -262,6 +266,10 @@
   },
   {
    "title": "הצטרפתם לרפורמת בעל עסק זעיר?אל תחכו לרגע האחרון - בצעו תיאום מס לשנת 2026!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס  פרק 52- האם לחוק עידוד השקעות הון יש פתרון לבעיית השכירות בישראל?",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -440,6 +448,8 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -533,9 +543,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-22 21:00:24",
+ "finished_utc": "2026-12-23 01:15:26",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
+  "text_rejected_no_verified_rewrite": 16,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
