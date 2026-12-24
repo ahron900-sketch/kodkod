@@ -1,11 +1,19 @@
 {
  "items": [
   {
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,23 +41,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN80: What’s changed, what’s next and why UN reform matters",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "In conversation Banking Supervision in Israel and Canada",
+   "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -189,10 +181,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ראש הממשלה גדי איזנקוט נפגש עם שגריר ארצות הברית בישראל מייק האקבי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס כניסה לשרת האוצר לירן אבישר בן-חורין",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -206,6 +194,10 @@
   },
   {
    "title": "מי לא מכיר את כרטיס \"פייטר\"? מאחורי הקלעים על הארנק שהשפיע על עשרות אלפי מילואימניקים | משרד האוצר",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "In conversation Banking Supervision in Israel and Canada",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -234,10 +226,6 @@
   },
   {
    "title": "האינפלציה והבנק המרכזי (חלק 4) - הגביע הקדוש של הבנקים המרכזיים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "האינפלציה והבנק המרכזי (חלק 3): למה דווקא 2%?",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -428,9 +416,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -523,9 +508,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-24 14:53:05",
+ "finished_utc": "2026-12-24 20:30:32",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
-  "video_rejected_enrich_failed_or_not_newsworthy": 92
+  "text_rejected_no_verified_rewrite": 10,
+  "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
