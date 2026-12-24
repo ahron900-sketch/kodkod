@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -9,11 +9,15 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Christmas in Low Earth Orbit",
+   "title": "Space Out in the Large Magellanic Cloud",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Space Out in the Large Magellanic Cloud",
+   "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Ban",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,6 +37,10 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "UN80: What’s changed, what’s next and why UN reform matters",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response d",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -46,18 +54,6 @@
   },
   {
    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "As super El Niño peaks, impact will last through 2027",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -448,7 +444,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -543,9 +538,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-23 20:44:08",
+ "finished_utc": "2026-12-24 00:56:12",
  "summary": {
-  "text_rejected_no_verified_rewrite": 15,
+  "text_rejected_no_verified_rewrite": 14,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
