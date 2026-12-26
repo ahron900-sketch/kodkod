@@ -5,7 +5,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -41,32 +41,8 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נוחת בפלורידה, ארה\"ב",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט משוחח עם העיתונאים על מטוס כנף ציון",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט לפני המראתו לארה\"ב לפגישה עם נשיא ארה\"ב דונלד טראמפ",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -169,7 +145,23 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "פגישת ראש הממשלה איזנקוט ונשיא ארה\"ב טראמפ",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט נוחת בפלורידה, ארה\"ב",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט משוחח עם העיתונאים על מטוס כנף ציון",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט לפני המראתו לארה\"ב לפגישה עם נשיא ארה\"ב דונלד טראמפ",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -186,6 +178,10 @@
   },
   {
    "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט נפגש עם מפקד סנטקום האדמירל בראד קופר",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -425,7 +421,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -518,9 +513,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-26 13:39:49",
+ "finished_utc": "2026-12-26 18:27:09",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
+  "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
