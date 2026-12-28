@@ -1,19 +1,23 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Counting Down to 2027: Four",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "US military attack on Cuba violates international law says UN chief",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -59,14 +63,6 @@
   {
    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Ban",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "אייל לוי והחברים  - עוד דקה | לוקחים אחריות - מונעים אלימות!",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -305,6 +301,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "אייל לוי והחברים  - עוד דקה | לוקחים אחריות - מונעים אלימות!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "גם אני נפלתי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -538,7 +538,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-28 14:20:23",
+ "finished_utc": "2026-12-28 23:56:58",
  "summary": {
   "text_rejected_no_verified_rewrite": 16,
   "video_rejected_enrich_failed_or_not_newsworthy": 91
