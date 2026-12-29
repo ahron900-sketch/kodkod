@@ -1,11 +1,23 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Haitians want 'future with hope': UN deputy chief",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Sudan: WFP reaches fewer people as funding falls short",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Security Council LIVE: US attack on Cuba",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Haitians want ‘future with hope’: UN deputy chief",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,32 +45,12 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Escalating violence forces thousands to flee in Sudan",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "Christmas in Gaza: Wishes of peace and justice for all",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
    "title": "Yemen: Women forced into roadside births amid funding cuts",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -86,6 +78,10 @@
   },
   {
    "title": "האדם שעוזר לנכי צה״ל לחזור לשירות צבאי | פודקאסט צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "אכיפה בלתי מתפשרת בכבישים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -117,11 +113,19 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ניסה להסתתר משוטרים ונתפס בסיוע רחפן",
+   "title": "לא מודעים, אבל זה קטלני - פודקאסט בנושא עישון וסיגריות אלקטרוניות",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "לא מודעים, אבל זה קטלני - פודקאסט בנושא עישון וסיגריות אלקטרוניות",
+   "title": "יו\"ר הוועדה לסקי להלומי הקרב: \"זו הוועדה שלכם\" | ועדת העבודה והרווחה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "“הגיע הזמן שמערכות אכיפת החוק יפעלו בנחרצות נגד גזענות” | ועדת החוקה, חוק ומשפט",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "'בשנת 2026 עיתונאים נאלצים לסקר עם אבטחה צמודה' | הוועדה לביטחון לאומי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -153,15 +157,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "“תפקידך בכוח - שבחורי הישיבות לא יקבלו כלום” | הוועדה הזמנית לענייני הכספים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "״הזכות להיות חבר כנסת היא זכות גדולה״ | נאומי בכורה במליאת הכנסת",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "\"לא כולם יכולים לשרת בצה\"ל אבל כולם יכולים לשרת\" | נאומי בכורה במליאת הכנסת",
+   "title": "ראש הממשלה גדי איזנקוט קיים ביקור ודיון העמקה עם ראש שירות הביטחון הכללי במטה השב\"כ",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -198,10 +194,6 @@
   },
   {
    "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "רה\"מ איזנקוט לראשי רשויות בעוטף עזה: המשימה היא פירוק הכוח הצבאי והשלטוני של החמאס והג'יהאד האסלאמי",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -270,6 +262,10 @@
   },
   {
    "title": "מעסיקים, העובדים שלכם תרמו השנה? אתם יכולים לעזור להם לקבל יותר נטו בתלוש!",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פודמס - פרק 51: הקיבוץ הופרט – שיטת המיסוי עדיין שיתופית",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -439,7 +435,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -533,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-29 15:13:09",
+ "finished_utc": "2026-12-29 21:52:18",
  "summary": {
-  "text_rejected_no_verified_rewrite": 14,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
