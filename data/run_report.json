@@ -1,11 +1,23 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "title": "Snowy Chicago",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Counting Down to 2027: Two",
+   "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -29,28 +41,16 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN envoy urges stronger protection for children caught in armed conflict",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
    "title": "12 reasons to be optimistic about global health in 2027",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "“הגיע הזמן שמערכות אכיפת החוק יפעלו בנחרצות נגד גזענות” | ועדת החוקה, חוק ומשפט",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "Christmas in Gaza: Wishes of peace and justice for all",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Yemen: Women forced into roadside births amid funding cuts",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "יו”ר הכנסת כהנא: “צריך לעשות רפורמה משפטית בהסכמה” | ועדת החוקה, חוק ומשפט",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -78,6 +78,10 @@
   },
   {
    "title": "האדם שעוזר לנכי צה״ל לחזור לשירות צבאי | פודקאסט צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "היום האחרון בשנה - לא היום האחרון של מישהו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -109,10 +113,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "ברגע האחרון: סוכל ניסיון הברחה ברכב מסחרי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "לא מודעים, אבל זה קטלני - פודקאסט בנושא עישון וסיגריות אלקטרוניות",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -125,15 +125,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "“הגיע הזמן שמערכות אכיפת החוק יפעלו בנחרצות נגד גזענות” | ועדת החוקה, חוק ומשפט",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "'בשנת 2026 עיתונאים נאלצים לסקר עם אבטחה צמודה' | הוועדה לביטחון לאומי",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "יו”ר הכנסת כהנא: “צריך לעשות רפורמה משפטית בהסכמה” | ועדת החוקה, חוק ומשפט",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -154,6 +146,10 @@
   },
   {
    "title": "“אם היינו מתים בקרב, אולי זה היה עדיף למערכת” | הוועדה הזמנית לענייני חוץ וביטחון",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה איזנקוט קיים ביקור ודיון העמקה במשרד לביטחון הפנים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -190,10 +186,6 @@
   },
   {
    "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט באוגדת עזה: \"צה\"ל הוא תעודת הביטוח של מדינת ישראל\"",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -277,6 +269,14 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "איך אתם עדיין לא מכירים את זה?😱",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מאמינים בכם💙",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "שידור חי מטקס חילופי שרים במשרד החינוך",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -306,14 +306,6 @@
   },
   {
    "title": "המטרה: יותר תלמידים שמסיימים עם \"בגרות-טק\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "עצרת הנוער המרכזית לזכרו של יצחק רבין ז\"ל לשנת תשפ\"ז",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "הזדמנות אמיתית לשנות",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -433,8 +425,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -528,9 +518,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-30 09:48:40",
+ "finished_utc": "2026-12-30 17:31:04",
  "summary": {
-  "text_rejected_no_verified_rewrite": 13,
+  "text_rejected_no_verified_rewrite": 11,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
