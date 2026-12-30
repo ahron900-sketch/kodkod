@@ -1,7 +1,15 @@
 {
  "items": [
   {
-   "title": "Snowy Chicago",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -43,14 +51,6 @@
   {
    "title": "12 reasons to be optimistic about global health in 2027",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "“הגיע הזמן שמערכות אכיפת החוק יפעלו בנחרצות נגד גזענות” | ועדת החוקה, חוק ומשפט",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "יו”ר הכנסת כהנא: “צריך לעשות רפורמה משפטית בהסכמה” | ועדת החוקה, חוק ומשפט",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -125,7 +125,15 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "“הגיע הזמן שמערכות אכיפת החוק יפעלו בנחרצות נגד גזענות” | ועדת החוקה, חוק ומשפט",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "'בשנת 2026 עיתונאים נאלצים לסקר עם אבטחה צמודה' | הוועדה לביטחון לאומי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "יו”ר הכנסת כהנא: “צריך לעשות רפורמה משפטית בהסכמה” | ועדת החוקה, חוק ומשפט",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -425,6 +433,8 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -518,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-30 17:31:04",
+ "finished_utc": "2026-12-30 22:55:51",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
