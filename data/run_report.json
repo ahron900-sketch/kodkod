@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Counting Down to 2027: Two",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Sudan: WFP reaches fewer people as funding falls short",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -109,6 +117,10 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
+   "title": "'מתוך הקרקע שבה גדלתי צמחו עקרונותיי וערכיי, ואביא איתי גם לשליחותי הציבורית בפוליטיקה'",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
    "title": "יו\"ר הוועדה לסקי להלומי הקרב: \"זו הוועדה שלכם\" | ועדת העבודה והרווחה",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -142,10 +154,6 @@
   },
   {
    "title": "“אם היינו מתים בקרב, אולי זה היה עדיף למערכת” | הוועדה הזמנית לענייני חוץ וביטחון",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "״למדתי להבין ולהכיל את הפחדים של היהודים״ | נאומי בכורה במליאת הכנסת",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -425,6 +433,8 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -518,9 +528,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-30 02:30:14",
+ "finished_utc": "2026-12-30 09:48:40",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 13,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
  }
 }
