@@ -1,11 +1,19 @@
 {
  "items": [
   {
-   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "title": "Artemis III SLS Short Stack Rolls Out",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Counting Down to 2027: One",
+   "title": "Gaza and West Bank: Palestinians still facing death and violence",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Gaza farmers slowly return to damaged fields",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -33,20 +41,8 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Sudan: WFP reaches fewer people as funding falls short",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Security Council LIVE: US attack on Cuba",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Haitians want ‘future with hope’: UN deputy chief",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "12 reasons to be optimistic about global health in 2027",
-   "outcome": "text_rejected_no_verified_rewrite"
+   "title": "האם רובוטים עומדים להיכנס לשדה הקרב? עושים סדר בכל השאלות | צה״ל",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "אם עברתם טירונות, כנראה שכבר שמעתם את המשפט - אבל מה עומד מאחוריו? | פודקאסט צה״ל",
@@ -73,7 +69,7 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "האדם שעוזר לנכי צה״ל לחזור לשירות צבאי | פודקאסט צה״ל",
+   "title": "אל תוותרו על כיסא בטיחות לילד",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -105,11 +101,11 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "נהרסו תחנות דלק פיראטיות ברהט",
+   "title": "עישון בקרב בני נוער: השאלה שכדאי לשאול את הילדים שלנו",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "לא מודעים, אבל זה קטלני - פודקאסט בנושא עישון וסיגריות אלקטרוניות",
+   "title": "סיגריות אלקטרוניות: למה ילדים ובני נוער מתמכרים בקלות רבה יותר?",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -428,8 +424,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -523,9 +518,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-31 11:29:54",
+ "finished_utc": "2026-12-31 18:59:09",
  "summary": {
-  "text_rejected_no_verified_rewrite": 12,
-  "video_rejected_enrich_failed_or_not_newsworthy": 92
+  "text_rejected_no_verified_rewrite": 10,
+  "video_rejected_enrich_failed_or_not_newsworthy": 93
  }
 }
