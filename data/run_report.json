@@ -41,23 +41,11 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "שוטר תפס משטובה עם נהג ללא רישיון",
+   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "חינוך פיננסי לילדים (וגם לגדולים)",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "שידור חי מטקס חילופי שרים במשרד החינוך",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "מתנדבי נוער מד\"א דיאנה בוניאק ודולב כהן שהצילו את חייו של נהג ההסעות משחזרים את האירוע",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "השיעור הכי חשוב בתיכון: שישה תלמידים הצילו את נהג ההסעות. מתנדבי נוער מד\"א שביצעו את ההחייאה משחזרים",
+   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -106,6 +94,10 @@
   },
   {
    "title": "עקפו על קו לבן ונתפסו על חם",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "שוטר תפס משטובה עם נהג ללא רישיון",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -169,10 +161,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -197,10 +185,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "טקס כניסה לשרת האוצר לירן אבישר בן-חורין",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -218,6 +202,10 @@
   },
   {
    "title": "In conversation Banking Supervision in Israel and Canada",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "חינוך פיננסי לילדים (וגם לגדולים)",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -282,6 +270,10 @@
   },
   {
    "title": "מאמינים בכם💙",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "שידור חי מטקס חילופי שרים במשרד החינוך",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -374,6 +366,14 @@
   },
   {
    "title": "ד\"ר שפיר בוטנר, הפראמדיק הראשי במד\"א מלמד איך אוכלים סופגניה בצורה בטוחה",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "מתנדבי נוער מד\"א דיאנה בוניאק ודולב כהן שהצילו את חייו של נהג ההסעות משחזרים את האירוע",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "השיעור הכי חשוב בתיכון: שישה תלמידים הצילו את נהג ההסעות. מתנדבי נוער מד\"א שביצעו את ההחייאה משחזרים",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -513,7 +513,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2027-01-01 15:45:14",
+ "finished_utc": "2027-01-01 21:52:18",
  "summary": {
   "text_rejected_no_verified_rewrite": 10,
   "video_rejected_enrich_failed_or_not_newsworthy": 92
