@@ -5,6 +5,10 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
+   "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Gaza and West Bank: Palestinians still facing death and violence",
    "outcome": "text_rejected_no_verified_rewrite"
   },
@@ -34,10 +38,6 @@
   },
   {
    "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -518,7 +518,7 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2026-12-31 18:59:09",
+ "finished_utc": "2027-01-01 00:13:02",
  "summary": {
   "text_rejected_no_verified_rewrite": 10,
   "video_rejected_enrich_failed_or_not_newsworthy": 93
