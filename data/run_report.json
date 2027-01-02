@@ -1,11 +1,19 @@
 {
  "items": [
   {
-   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "title": "Artemis III SLS Short Stack Rolls Out",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "Artemis III SLS Short Stack Rolls Out",
+   "title": "Iran: Civilians face ‘further death, destruction and suffering’ as war reignites, warns Türk",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -31,54 +39,6 @@
   {
    "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
    "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט קיים ביקור ודיון העמקה במשרד לביטחון הפנים",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט קיים ביקור ודיון העמקה עם ראש שירות הביטחון הכללי במטה השב\"כ",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "פגישת ראש הממשלה איזנקוט ונשיא ארה\"ב טראמפ",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט נוחת בפלורידה, ארה\"ב",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט משוחח עם העיתונאים על מטוס כנף ציון",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה גדי איזנקוט לפני המראתו לארה\"ב לפגישה עם נשיא ארה\"ב דונלד טראמפ",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "ראש הממשלה איזנקוט קיבל אגרת אישית ומכתב ממלך מרוקו: \"למינויך לתפקיד יש משמעות מיוחדת עבור מרוקו\"",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
    "title": "האם רובוטים עומדים להיכנס לשדה הקרב? עושים סדר בכל השאלות | צה״ל",
@@ -182,6 +142,42 @@
   },
   {
    "title": "סגן השר לביטחון פנים במענה לשאילתות הח”כים: “לשר יש אמון מלא במשטרה ישראל” | מליאת הכנסת",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הצהרה לתקשורת של הדובר הלאומי וראש מערך ההסברה הלאומי תת-אלוף (במיל') דניאל הגרי",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט בפתח ישיבת הממשלה - 02/01/2027",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "הצהרת הדובר הלאומי, תא\"ל (במיל') דניאל הגרי - מבצע ״ברית אמת״ 02.01.27",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "PM Eisenkot Holds Security Assessment",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה איזנקוט קיים ביקור ודיון העמקה במשרד לביטחון הפנים",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט קיים ביקור ודיון העמקה עם ראש שירות הביטחון הכללי במטה השב\"כ",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "ראש הממשלה גדי איזנקוט קיים סדרת דיונים במטה המוסד, עם ראש המוסד רומן גופמן",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "פגישת ראש הממשלה איזנקוט ונשיא ארה\"ב טראמפ",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -420,7 +416,6 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -513,9 +508,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2027-01-02 09:31:51",
+ "finished_utc": "2027-01-02 16:32:55",
  "summary": {
-  "text_rejected_no_verified_rewrite": 11,
+  "text_rejected_no_verified_rewrite": 10,
   "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
