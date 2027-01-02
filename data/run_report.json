@@ -1,7 +1,15 @@
 {
  "items": [
   {
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
    "title": "Artemis III SLS Short Stack Rolls Out",
+   "outcome": "text_rejected_no_verified_rewrite"
+  },
+  {
+   "title": "The tour guides who open the UN’s doors to the world",
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
@@ -37,15 +45,7 @@
    "outcome": "text_rejected_no_verified_rewrite"
   },
   {
-   "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-   "outcome": "text_rejected_no_verified_rewrite"
-  },
-  {
-   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
-   "title": "דברי ראש הממשלה איזנקוט בפתח ישיבת הממשלה - 20/12/2026",
+   "title": "שירותי תחבורה מכל מקום, מתי שנוח לכם",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -158,6 +158,10 @@
   },
   {
    "title": "ראש הממשלה גדי איזנקוט קיים ביקור ודיון העמקה עם ראש שירות הביטחון הכללי במטה השב\"כ",
+   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
+  },
+  {
+   "title": "דברי רה\"מ איזנקוט בפתח ישיבת הממשלה - 27.12.26",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
@@ -305,10 +309,6 @@
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
   {
-   "title": "שירותי תחבורה מכל מקום, מתי שנוח לכם",
-   "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
-  },
-  {
    "title": "ההרכב החדש של ירושלים - רשת רכבות קלות אחת!",
    "outcome": "video_rejected_enrich_failed_or_not_newsworthy"
   },
@@ -420,7 +420,7 @@
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
-  "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+  "article_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
@@ -513,9 +513,9 @@
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
   "video_enrich: HTTP Error 401: Unauthorized | body: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n"
  ],
- "finished_utc": "2027-01-01 21:52:18",
+ "finished_utc": "2027-01-02 02:29:07",
  "summary": {
-  "text_rejected_no_verified_rewrite": 10,
-  "video_rejected_enrich_failed_or_not_newsworthy": 92
+  "text_rejected_no_verified_rewrite": 11,
+  "video_rejected_enrich_failed_or_not_newsworthy": 91
  }
 }
